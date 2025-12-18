@@ -1,0 +1,9 @@
+{
+  "Version": 1,
+  "EndpointUrl": "http://api-2kwarm.fun/servers",
+  "ServerId": "cs2-1",
+  "ApiKey": "",
+  "PushIntervalSeconds": 5,
+  "MinPushIntervalMs": 1000,
+  "HttpTimeoutSeconds": 5
+}

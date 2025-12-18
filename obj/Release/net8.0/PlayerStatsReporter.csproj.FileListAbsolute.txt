@@ -1,0 +1,12 @@
+D:\CSharpProjects\cs2-plugins\PlayerStatsReporter\PlayerStatsReporter\bin\Release\net8.0\PlayerStatsReporter.deps.json
+D:\CSharpProjects\cs2-plugins\PlayerStatsReporter\PlayerStatsReporter\bin\Release\net8.0\PlayerStatsReporter.dll
+D:\CSharpProjects\cs2-plugins\PlayerStatsReporter\PlayerStatsReporter\bin\Release\net8.0\PlayerStatsReporter.pdb
+D:\CSharpProjects\cs2-plugins\PlayerStatsReporter\PlayerStatsReporter\obj\Release\net8.0\PlayerStatsReporter.csproj.AssemblyReference.cache
+D:\CSharpProjects\cs2-plugins\PlayerStatsReporter\PlayerStatsReporter\obj\Release\net8.0\PlayerStatsReporter.GeneratedMSBuildEditorConfig.editorconfig
+D:\CSharpProjects\cs2-plugins\PlayerStatsReporter\PlayerStatsReporter\obj\Release\net8.0\PlayerStatsReporter.AssemblyInfoInputs.cache
+D:\CSharpProjects\cs2-plugins\PlayerStatsReporter\PlayerStatsReporter\obj\Release\net8.0\PlayerStatsReporter.AssemblyInfo.cs
+D:\CSharpProjects\cs2-plugins\PlayerStatsReporter\PlayerStatsReporter\obj\Release\net8.0\PlayerStatsReporter.csproj.CoreCompileInputs.cache
+D:\CSharpProjects\cs2-plugins\PlayerStatsReporter\PlayerStatsReporter\obj\Release\net8.0\PlayerStatsReporter.dll
+D:\CSharpProjects\cs2-plugins\PlayerStatsReporter\PlayerStatsReporter\obj\Release\net8.0\refint\PlayerStatsReporter.dll
+D:\CSharpProjects\cs2-plugins\PlayerStatsReporter\PlayerStatsReporter\obj\Release\net8.0\PlayerStatsReporter.pdb
+D:\CSharpProjects\cs2-plugins\PlayerStatsReporter\PlayerStatsReporter\obj\Release\net8.0\ref\PlayerStatsReporter.dll
